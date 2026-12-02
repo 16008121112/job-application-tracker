@@ -35,7 +35,7 @@ A static, single-page job application tracker built with vanilla HTML, CSS and J
 
 ## Screenshot
 
-![Job Application Tracker with sample data](screenshot.png)
+![Job Application Tracker with sample data](docs/screenshot.svg)
 
 ## Privacy
 
